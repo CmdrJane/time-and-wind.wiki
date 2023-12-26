@@ -19,7 +19,7 @@ To enable synchronization with system time go to `config/time-and-wind/config.js
 
 To enable separate configs per dimension in the same file set `systemTimePerDimensions` to true
 
-To customize configurations system time sync to go `config/time-and-wind/system-time-data-global.json` or `system-time-data.json` if you have `systemTimePerDimensions` enabled and make changes there.
+To customize configurations system time sync go to `config/time-and-wind/system-time-data-global.json` or `system-time-data.json` if you have `systemTimePerDimensions` enabled and make changes there.
 
 After all changes to configuration have been made use `/taw reload to apply changes`
 
