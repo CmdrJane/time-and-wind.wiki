@@ -1,1 +1,32 @@
-Test
+This is quick configuration guide. It will explain how to setup custom time length in your minecraft dimensions
+
+## Option 2:
+After installing mod launch minecraft at least once. Configuration files will generate in your mc folder/config/time-and-wind folder
+
+Open time-data.json with any text editor. Contents of this file will look like this:
+
+_{\
+  "minecraft:overworld": {\
+    "dayDuration": 12000,\
+    "nightDuration": 12000\
+  }_
+
+The key being "minecraft:overworld" specifies the world id for which setting should be applied
+
+"dayDuration" and "nightDuration" controls the length of day and night respectively the values being specified in ticks
+
+Changing this values will change duration of day in night. The formula for this is _minutes * 1200_
+
+So if you want day a hour long and night 20 minutes long then we multiply 60 by 1200. The result is 72000
+
+Same for night: 20 multiply by 1200 = 24000
+
+Resulting config:
+
+_{\
+  "minecraft:overworld": {\
+    "dayDuration": 72000,\
+    "nightDuration": 24000\
+  }_
+
+If you are in game you can simply reload configuration by typing /taw reload for changes to take effect
