@@ -24,4 +24,11 @@ This is list of all registered by mod commands:
 
 `/taw get-light-level` - debug command. Returns [light level](https://minecraft.wiki/w/Light)
 
+`/taw time-ticker-values` - debug command. Will print current time cycle setting for current world
+
+`/taw system-time` - will print formatted server time
+
+
+
+
 
