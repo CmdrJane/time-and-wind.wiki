@@ -1,4 +1,11 @@
 This is list of all registered by mod commands:
 
-`/taw reload` - reloads configuration, use after any changes made to mod configuration through config files or other commands
-`/taw enable-debug` - enables debug mod, this allows all players to use debug commands on server. By default those command may be used only by operators
+`/taw reload` - reloads configuration, use after any changes made to mod configuration through config files or other commands\
+`/taw enable-debug <true/false>` - enables debug mod, this allows all players to use debug commands on server. By default those command may be used only by operators\
+`/taw get-current-world-id` - returns the world id of dimension you are currently in\
+`/taw set-cycle-length <world-id> <day-duration> <night-duration>` - sets day/night cycle length for specified world\
+`/taw remove-cycle-entry <world-id>` - removes day/night cycle data for specified world\
+`/taw switch-system-time-sync <true/false>` - enables/disables synchronization with real time\
+`/taw switch-sys-time-per-dimension <true/false>` - enables/disables real time sync configuration per each dimension
+
+
