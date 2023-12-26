@@ -1,5 +1,20 @@
 This is quick configuration guide. It will explain how to setup custom time length in your minecraft dimensions
 
+## Option 1:
+After installing mod launch your game and go into any world
+
+Open chat and type command /taw set-cycle-length minecraft:overworld <desired day lenght> <desired night lenght>
+
+Day length and night length are specified in tics. The formula for this is _minutes * 1200_
+
+So if you want day a hour long and night 20 minutes long then we multiply 60 by 1200. The result is 72000
+
+Same for night: 20 multiply by 1200 = 24000
+
+So the resulting command will be: /taw set-cycle-length minecraft:overworld 72000 24000
+
+After that type in chat /taw reload for changes to take effect
+
 ## Option 2:
 After installing mod launch minecraft at least once. Configuration files will generate in your mc folder/config/time-and-wind folder
 
