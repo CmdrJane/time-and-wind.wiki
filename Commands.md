@@ -10,5 +10,7 @@ This is list of all registered by mod commands:
 `/taw set-system-time-properties <world-id> <sunrise hour> <sunset hour> <UTC Timezone>` - sets real time sync configuration for specified world\
 `/taw set-global-sys-time-properties <sunrise hour> <sunset hour> <UTC Timezone>` - sets global config for real time sync\
 `/taw parse-worlds-ids` - will dump all registered dimension identifiers in `taw-worlds-ids.json` located in your root version folder
+`/taw get-ambient-darkness` - debug command. Returns ambient darkness level. 
+`/taw get-light-level` - debug command. Returns [light level](https://minecraft.wiki/w/Light)
 
 
