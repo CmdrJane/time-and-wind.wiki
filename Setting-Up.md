@@ -1,5 +1,6 @@
 This is quick configuration guide. It will explain how to setup custom time length in your minecraft dimensions
-Seizure warning: Setting values less than 6000 ticks may cause epilepsy or other unwanted side effects!
+
+**Seizure warning: Setting values less than 6000 ticks may cause epilepsy or other unwanted side effects!**
 
 ## Option 1:
 After installing mod launch your game and go into any world
