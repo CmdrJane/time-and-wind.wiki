@@ -5,7 +5,7 @@ After installing mod launch your game and go into any world
 
 Open chat and type command `/taw set-cycle-length minecraft:overworld <desired day length> <desired night length>`
 
-Day length and night length are specified in tics. The formula for this is _minutes * 1200_
+Day length and night length are specified in ticks. The formula for this is _minutes * 1200_
 
 So if you want day a hour long and night 20 minutes long then we multiply 60 by 1200. The result is 72000
 
