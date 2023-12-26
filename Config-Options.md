@@ -7,6 +7,7 @@ Below is list of all configuration options located in `config/time-and-wind/conf
 `"systemTimePerDimensions" <true/false>` - by default false. If enabled and "syncWithSystemTime" is also enabled then settings for PC time synchronization are going to be per minecraft dimension. Those are located in `config/time-and-wind/system-time-data.json`
 
 `"enableNightSkipAcceleration" <true/false>` - by default false. If enabled then when sleeping night would not pass instantly. Instead time flow would be accelerated until dawn
+
 `"accelerationSpeed" <int>` - Integer value of how much time in ticks will be skipped per tick while sleeping. Default 30.
 
 In older versions:
