@@ -18,7 +18,7 @@ So the resulting command will be: `/taw set-cycle-length minecraft:overworld 720
 After that type in chat `/taw reload` for changes to take effect
 
 ## Option 2:
-After installing mod launch minecraft at least once. Configuration files will generate in your mc folder/config/time-and-wind folder
+After installing mod launch minecraft at least once. Configuration files will generate in your mc folder/config/time-and-wind
 
 Open time-data.json with any text editor. Contents of this file will look like this:
 
