@@ -32,7 +32,7 @@ The key being "minecraft:overworld" specifies the world id for which setting sho
 
 "dayDuration" and "nightDuration" controls the length of day and night respectively the values being specified in ticks
 
-Changing this values will change duration of day in night. The formula for this is _minutes * 1200_
+Changing this values will change duration of day and night. The formula for this is _minutes * 1200_
 
 So if you want day a hour long and night 20 minutes long then we multiply 60 by 1200. The result is 72000
 
